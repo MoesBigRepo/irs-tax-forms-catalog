@@ -20,18 +20,18 @@
       "url": "https://mytax.mo.gov/rptp/portal/home/returned-refund-checks"
     }
   ],
-  "generated_at": "2026-12-15T06:50:26+00:00",
-  "record_count": 4351,
+  "generated_at": "2026-12-21T19:10:53+00:00",
+  "record_count": 4375,
   "record_count_by_state": {
     "CA": 32,
-    "CT": 57,
+    "CT": 59,
     "DE": 198,
-    "FL": 479,
+    "FL": 497,
     "GA": 8,
     "MA": 8,
     "MD": 2,
     "ME": 1,
-    "MO": 896,
+    "MO": 901,
     "MS": 2066,
     "NC": 8,
     "NH": 1,
@@ -41,10 +41,10 @@
     "SC": 55,
     "TX": 45,
     "VA": 186,
-    "WA": 169
+    "WA": 168
   },
   "record_count_by_type": {
-    "document": 4231,
+    "document": 4255,
     "source_page": 120
   }
 }
