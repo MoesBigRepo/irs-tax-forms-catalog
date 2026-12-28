@@ -1,8 +1,8 @@
 {
   "dataset": "current",
-  "generated_at": "2026-12-21T19:03:44+00:00",
+  "generated_at": "2026-12-28T20:04:12+00:00",
   "label": "Current IRS forms, instructions, and publications",
-  "record_count": 3149,
+  "record_count": 3153,
   "records": [
     {
       "dataset": "current",
@@ -1526,7 +1526,7 @@
       "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p596.pdf",
-      "posted_date": "12/03/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Publication 596",
       "revision_date": "2026",
       "revision_year": "2026",
@@ -4012,10 +4012,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f990.pdf",
-      "posted_date": "12/12/2025",
+      "posted_date": "12/22/2026",
       "product_number": "Form 990",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
       "title": "Return of Organization Exempt From Income Tax"
     },
@@ -4089,10 +4089,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f990sa.pdf",
-      "posted_date": "12/09/2025",
+      "posted_date": "12/23/2026",
       "product_number": "Form 990 or 990-EZ (Sch A)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
       "title": "Public Charity Status and Public Support"
     },
@@ -4106,17 +4106,6 @@
       "revision_year": "2025",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
       "title": "Instructions for Schedule A (Form 990 or Form 990-EZ), Public Charity Status and Public Support"
-    },
-    {
-      "dataset": "current",
-      "kind": "form",
-      "pdf_url": "https://www.irs.gov/pub/irs-pdf/f990sc.pdf",
-      "posted_date": "11/10/2025",
-      "product_number": "Form 990 or 990-EZ (Sch C)",
-      "revision_date": "2025",
-      "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
-      "title": "Political Campaign and Lobbying Activities"
     },
     {
       "dataset": "current",
@@ -4220,6 +4209,17 @@
     {
       "dataset": "current",
       "kind": "form",
+      "pdf_url": "https://www.irs.gov/pub/irs-pdf/f990sc.pdf",
+      "posted_date": "12/28/2026",
+      "product_number": "Form 990 (Schedule C)",
+      "revision_date": "2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
+      "title": "Political Campaign and Lobbying Activities"
+    },
+    {
+      "dataset": "current",
+      "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f990sd.pdf",
       "posted_date": "12/30/2024",
       "product_number": "Form 990 (Schedule D)",
@@ -4287,10 +4287,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i990sh.pdf",
-      "posted_date": "12/16/2025",
+      "posted_date": "12/28/2026",
       "product_number": "Instruction 990 (Schedule H)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=1",
       "title": "Instructions for Schedule H (Form 990), Hospitals"
     },
@@ -4958,10 +4958,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1040s8.pdf",
-      "posted_date": "01/26/2026",
+      "posted_date": "12/28/2026",
       "product_number": "Instruction 1040 (Schedule 8812)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=2",
       "title": "Instructions for Schedule 8812 (Form 1040), Credit for Qualifying Children and Other Dependents"
     },
@@ -5937,10 +5937,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1065s23.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/22/2026",
       "product_number": "Instruction 1065 (Schedule K-2 & K-3)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=2",
       "title": "Partnership Instructions for Schedules K-2 and K-3 (Form 1065), Partners' Distributive Share Items - International and Partner's Share of Income, Deductions, Credits, etc. - International"
     },
@@ -6452,6 +6452,17 @@
     },
     {
       "dataset": "current",
+      "kind": "form",
+      "pdf_url": "https://www.irs.gov/pub/irs-pdf/f1099da--2026.pdf",
+      "posted_date": "01/12/2026",
+      "product_number": "Form 1099-DA",
+      "revision_date": "2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=2",
+      "title": "Digital Asset Proceeds From Broker Transactions"
+    },
+    {
+      "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1099da.pdf",
       "posted_date": "12/14/2026",
@@ -6601,7 +6612,7 @@
       "product_number": "Form 1099-LS",
       "revision_date": "Apr 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=2",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "Reportable Life Insurance Sale (Info Copy Only)"
     },
     {
@@ -6874,8 +6885,8 @@
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f1116sb.pdf",
       "posted_date": "12/21/2026",
       "product_number": "Form 1116 (Schedule B)",
-      "revision_date": "Dec 2022",
-      "revision_year": "2022",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "Foreign Tax Carryover Reconciliation Schedule"
     },
@@ -7785,10 +7796,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f1120sk2.pdf",
-      "posted_date": "01/09/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Form 1120-S (Schedule K-2)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "Shareholders' Pro Rata Share Items-International"
     },
@@ -7796,10 +7807,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1120s23.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Instruction 1120-S (Schedule K-2 & K-3)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "S Corporation Instructions for Schedules K-2 and K-3 (Form 1120-S), Shareholders' Pro Rata Share Items - International and Shareholder's Share of Income, Deductions, Credits, etc. - International"
     },
@@ -7807,10 +7818,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f1120sk3.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Form 1120-S (Schedule K-3)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "Shareholder's Share of Income, Deductions, Credits, etc. - International"
     },
@@ -7818,10 +7829,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1120sk3.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Instruction 1120-S (Schedule K-3)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
       "title": "Shareholder's Instructions for Schedule K-3 (Form 1120-S), Shareholder's Share of Income, Deductions, Credits, etc. - International"
     },
@@ -8390,7 +8401,7 @@
       "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p1494.pdf",
-      "posted_date": "12/15/2025",
+      "posted_date": "12/23/2026",
       "product_number": "Publication 1494",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
@@ -8801,7 +8812,7 @@
       "product_number": "Publication 2104-C",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=3",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=4",
       "title": "National Taxpayer Advocate Annual Report to Congress (Executive Summary)"
     },
     {
@@ -9842,10 +9853,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i3800.pdf",
-      "posted_date": "01/16/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Instruction 3800",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=4",
       "title": "Instructions for Form 3800 and Schedule A, General Business Credit"
     },
@@ -10425,10 +10436,10 @@
       "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p4163.pdf",
-      "posted_date": "12/10/2025",
+      "posted_date": "12/22/2026",
       "product_number": "Publication 4163",
-      "revision_date": "Dec 2025",
-      "revision_year": "2025",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=4",
       "title": "Modernized e-File (MeF) Information for Authorized IRS e-File Providers for Business Returns"
     },
@@ -11001,7 +11012,7 @@
       "product_number": "Form 4361",
       "revision_date": "Jan 2011",
       "revision_year": "2011",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=4",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
       "title": "Application for Exemption From Self-Employment Tax for Use By Ministers, Members of Religious Orders and Christian Science Practitioners"
     },
     {
@@ -11690,10 +11701,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i4547.pdf",
-      "posted_date": "01/08/2026",
+      "posted_date": "12/28/2026",
       "product_number": "Instruction 4547",
-      "revision_date": "Dec 2025",
-      "revision_year": "2025",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
       "title": "Instructions for Form 4547, Trump Account Election(s)"
     },
@@ -12458,6 +12469,17 @@
     },
     {
       "dataset": "current",
+      "kind": "instruction",
+      "pdf_url": "https://www.irs.gov/pub/irs-pdf/i4835.pdf",
+      "posted_date": "12/23/2026",
+      "product_number": "Instruction 4835",
+      "revision_date": "2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
+      "title": "Instructions for Form 4835"
+    },
+    {
+      "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p4836en.pdf",
       "posted_date": "10/22/2024",
@@ -12614,10 +12636,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f4868.pdf",
-      "posted_date": "12/30/2025",
+      "posted_date": "12/23/2026",
       "product_number": "Form 4868",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
       "title": "Application for Automatic Extension of Time to File U.S. Individual Income Tax Return"
     },
@@ -13190,7 +13212,7 @@
       "product_number": "Publication 5046",
       "revision_date": "Oct 2021",
       "revision_year": "2021",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
       "title": "Volunteer to Help Others Help Themselves"
     },
     {
@@ -13201,7 +13223,7 @@
       "product_number": "Publication 5047",
       "revision_date": "Oct 2021",
       "revision_year": "2021",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=5",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
       "title": "Facilitated Self Assistance for SPEC Partners"
     },
     {
@@ -13522,6 +13544,17 @@
       "revision_year": "2018",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
       "title": "The IRS Collection Process -- Your Rights and Responsibilities"
+    },
+    {
+      "dataset": "current",
+      "kind": "publication",
+      "pdf_url": "https://www.irs.gov/pub/irs-pdf/p5108.pdf",
+      "posted_date": "12/22/2026",
+      "product_number": "Publication 5108",
+      "revision_date": "Sep 2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
+      "title": "Statistics of Income - Corporation Income Tax Returns Line Item Estimates Tax Year 2023"
     },
     {
       "dataset": "current",
@@ -14352,12 +14385,12 @@
       "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p5252.pdf",
-      "posted_date": "11/19/2024",
+      "posted_date": "12/23/2026",
       "product_number": "Publication 5252",
-      "revision_date": "Nov 2024",
-      "revision_year": "2024",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
-      "title": "Enroll in the IRS eLevy Program today"
+      "title": "eLevy Publication"
     },
     {
       "dataset": "current",
@@ -14671,10 +14704,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i5300.pdf",
-      "posted_date": "05/31/2023",
+      "posted_date": "12/21/2026",
       "product_number": "Instruction 5300",
-      "revision_date": "Jun 2023",
-      "revision_year": "2023",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
       "title": "Instructions for Form 5300, Application for Determination for Employee Benefit Plan"
     },
@@ -15379,7 +15412,7 @@
       "product_number": "Publication 5348-A (ru)",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
       "title": "Get Ready to File Taxes (Russian Version)"
     },
     {
@@ -15390,7 +15423,7 @@
       "product_number": "Publication 5348-A (sp)",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
       "title": "Get Ready to File Taxes (Spanish Version)"
     },
     {
@@ -15401,7 +15434,7 @@
       "product_number": "Publication 5348-A (vie)",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=6",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
       "title": "Get Ready to File Taxes (Vietnamese Version)"
     },
     {
@@ -17579,7 +17612,7 @@
       "product_number": "Form 5471 (Schedule R)",
       "revision_date": "Dec 2020",
       "revision_year": "2020",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
       "title": "Distributions From a Foreign Corporation"
     },
     {
@@ -17590,7 +17623,7 @@
       "product_number": "Form 5472",
       "revision_date": "Dec 2026",
       "revision_year": "2026",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
       "title": "Information Return of a 25% Foreign-Owned U.S. Corporation or a Foreign Corporation Engaged In a U.S. Trade or Business (Under Sections 6038A and 6038C of the Internal Revenue Code)"
     },
     {
@@ -17601,7 +17634,7 @@
       "product_number": "Instruction 5472",
       "revision_date": "Dec 2026",
       "revision_year": "2026",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=7",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
       "title": "Instructions for Form 5472, Information Return of a 25% Foreign-Owned U.S. Corporation or a Foreign Corporation Engaged in a U.S. Trade or Business"
     },
     {
@@ -19779,7 +19812,7 @@
       "product_number": "Publication 5579",
       "revision_date": "Aug 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
       "title": "Exempt Organizations Technical Guide TG 3-21: Private Operating Foundations - IRC Section 4942(j)(3)"
     },
     {
@@ -19790,7 +19823,7 @@
       "product_number": "Publication 5580",
       "revision_date": "Aug 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
       "title": "Exempt Organizations Technical Guide TG 57 Taxes on Net Investment Income IRC Section 4940"
     },
     {
@@ -19801,7 +19834,7 @@
       "product_number": "Publication 5581",
       "revision_date": "Aug 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=8",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
       "title": "Exempt Organizations Technical Guide TG 59 Taxes on Foundation Failure to Distribute Income IRC 4942"
     },
     {
@@ -20622,12 +20655,12 @@
       "dataset": "current",
       "kind": "publication",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/p5713.pdf",
-      "posted_date": "02/07/2025",
+      "posted_date": "12/28/2026",
       "product_number": "Publication 5713",
-      "revision_date": "Feb 2025",
-      "revision_year": "2025",
+      "revision_date": "Sep 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
-      "title": "Due Diligence Interviews -- Steps to Success"
+      "title": "Due Diligence Interviews: Steps to Success"
     },
     {
       "dataset": "current",
@@ -21979,7 +22012,7 @@
       "product_number": "Publication 5867",
       "revision_date": "Oct 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
       "title": "Clean Vehicle Dealer and Seller Energy Credits Online Registration User Guide"
     },
     {
@@ -21990,7 +22023,7 @@
       "product_number": "Publication 5867-A",
       "revision_date": "Jan 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
       "title": "Inflation Reduction Act (IRA) New and Used Clean Vehicle Time-of-Sale Reporting User Guide"
     },
     {
@@ -22001,7 +22034,7 @@
       "product_number": "Publication 5867-B",
       "revision_date": "Dec 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=9",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
       "title": "Clean Vehicle Dealer and Seller Energy Credits Online Registration: Return Vehicles (For Dealers)"
     },
     {
@@ -24179,7 +24212,7 @@
       "product_number": "Publication 6130",
       "revision_date": "Nov 2026",
       "revision_year": "2026",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
       "title": "Adoption Tax Credit"
     },
     {
@@ -24190,7 +24223,7 @@
       "product_number": "Publication 6133",
       "revision_date": "Mar 2026",
       "revision_year": "2026",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
       "title": "Do you receive tips or earn overtime pay at work?"
     },
     {
@@ -24201,7 +24234,7 @@
       "product_number": "Publication 6138",
       "revision_date": "Feb 2026",
       "revision_year": "2026",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=10",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
       "title": "Your Path to Reporting Tax Fraud & Tax Scams"
     },
     {
@@ -26287,7 +26320,7 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i8582cr.pdf",
-      "posted_date": "12/21/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Instruction 8582-CR",
       "revision_date": "Dec 2026",
       "revision_year": "2026",
@@ -26379,7 +26412,7 @@
       "product_number": "Form 8609",
       "revision_date": "Dec 2021",
       "revision_year": "2021",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
       "title": "Low-Income Housing Credit Allocation and Certification"
     },
     {
@@ -26390,7 +26423,7 @@
       "product_number": "Instruction 8609",
       "revision_date": "Dec 2025",
       "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
       "title": "Instructions for Form 8609, Low-Income Housing Credit Allocation and Certification"
     },
     {
@@ -26401,7 +26434,7 @@
       "product_number": "Form 8609-A",
       "revision_date": "Dec 2008",
       "revision_year": "2008",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=11",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
       "title": "Annual Statement for Low-Income Housing Credit"
     },
     {
@@ -27959,10 +27992,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f8865sk2.pdf",
-      "posted_date": "01/07/2026",
+      "posted_date": "12/22/2026",
       "product_number": "Form 8865 (Schedule K-2)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
       "title": "Partners' Distributive Share Items - International"
     },
@@ -27981,10 +28014,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f8865sk3.pdf",
-      "posted_date": "01/06/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Form 8865 (Schedule K-3)",
-      "revision_date": "2025",
-      "revision_year": "2025",
+      "revision_date": "2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
       "title": "Partner's Share of Income, Deductions, Credits, etc.-International"
     },
@@ -28443,12 +28476,12 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f8882.pdf",
-      "posted_date": "12/16/2026",
+      "posted_date": "12/28/2026",
       "product_number": "Form 8882",
       "revision_date": "Dec 2026",
       "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
-      "title": "Credit for Employer-Provided Childcare Facilities and Services"
+      "title": "Employer-Provided Childcare Credit"
     },
     {
       "dataset": "current",
@@ -28575,11 +28608,11 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i8889.pdf",
-      "posted_date": "12/04/2025",
+      "posted_date": "12/22/2026",
       "product_number": "Instruction 8889",
-      "revision_date": "2025",
-      "revision_year": "2025",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
+      "revision_date": "2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Instructions for Form 8889, Health Savings Accounts (HSAs)"
     },
     {
@@ -28590,7 +28623,7 @@
       "product_number": "Form 8892",
       "revision_date": "Dec 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Application for Automatic Extension of Time To File Form 709 or Form 709-NA and/or Payment of Gift/Generation-Skipping Transfer Tax"
     },
     {
@@ -28601,7 +28634,7 @@
       "product_number": "Instruction 8892",
       "revision_date": "Dec 2024",
       "revision_year": "2024",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=12",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Instructions for Form 8892, Application for Automatic Extension of Time to File Form 709 or Form 709-NA and/or Payment of Gift/Generation-Skipping Transfer Tax"
     },
     {
@@ -29070,10 +29103,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f8933.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Form 8933",
-      "revision_date": "Dec 2025",
-      "revision_year": "2025",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Carbon Oxide Sequestration Credit"
     },
@@ -29565,10 +29598,10 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i8964ele.pdf",
-      "posted_date": "01/12/2026",
+      "posted_date": "12/23/2026",
       "product_number": "Instruction 8964-ELE",
-      "revision_date": "Dec 2025",
-      "revision_year": "2025",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Instructions for Form 8964-ELE, Section 987 Elections"
     },
@@ -29895,12 +29928,12 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i8986.pdf",
-      "posted_date": "01/07/2025",
+      "posted_date": "12/22/2026",
       "product_number": "Instruction 8986",
-      "revision_date": "Dec 2024",
-      "revision_year": "2024",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
-      "title": "Instructions for Form 8986, Partner's Share of Adjustment(s) to Partnership-Related Item(s) (Required Under Sections 6226 and 6227)"
+      "title": "Instructions for Form 8986, Partner's Share of Adjustment(s) to Partnership Adjustment Tracking Report (Required Under Sections 6226 and 6227)"
     },
     {
       "dataset": "current",
@@ -30049,7 +30082,7 @@
       "dataset": "current",
       "kind": "instruction",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/i8994.pdf",
-      "posted_date": "12/17/2026",
+      "posted_date": "12/22/2026",
       "product_number": "Instruction 8994",
       "revision_date": "Dec 2026",
       "revision_year": "2026",
@@ -30148,10 +30181,10 @@
       "dataset": "current",
       "kind": "form",
       "pdf_url": "https://www.irs.gov/pub/irs-pdf/f8996.pdf",
-      "posted_date": "12/22/2021",
+      "posted_date": "12/28/2026",
       "product_number": "Form 8996",
-      "revision_date": "Dec 2021",
-      "revision_year": "2021",
+      "revision_date": "Dec 2026",
+      "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
       "title": "Qualified Opportunity Fund"
     },
@@ -30779,7 +30812,7 @@
       "product_number": "Form 13424-N",
       "revision_date": "Apr 2016",
       "revision_year": "2016",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
       "title": "Low Income Taxpayer Clinic (LITC) Program Narrative Report"
     },
     {
@@ -30790,7 +30823,7 @@
       "product_number": "Form 13424-P",
       "revision_date": "Sep 2021",
       "revision_year": "2021",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
       "title": "Application For Special Appearance Authorization"
     },
     {
@@ -30801,7 +30834,7 @@
       "product_number": "Form 13424-Q",
       "revision_date": "Sep 2021",
       "revision_year": "2021",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=13",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
       "title": "LITC or STCP Student and Law Graduate Information Chart"
     },
     {
@@ -32979,7 +33012,7 @@
       "product_number": "Form 15101",
       "revision_date": "Oct 2017",
       "revision_year": "2017",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=15",
       "title": "Provide a Social Security Number (SSN) for Adoptive Child"
     },
     {
@@ -32990,7 +33023,7 @@
       "product_number": "Form 15101 (sp)",
       "revision_date": "Oct 2017",
       "revision_year": "2017",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=15",
       "title": "Provide a Social Security Number (SSN) for Adoptive Child (Spanish Version)"
     },
     {
@@ -33001,7 +33034,7 @@
       "product_number": "Form 15103",
       "revision_date": "Jun 2017",
       "revision_year": "2017",
-      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=14",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=15",
       "title": "Form 1040 Return Delinquency"
     },
     {
@@ -33861,6 +33894,17 @@
       "revision_year": "2026",
       "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=15",
       "title": "Employee Representative's Quarterly Railroad Tax Return"
+    },
+    {
+      "dataset": "current",
+      "kind": "instruction",
+      "pdf_url": "https://www.irs.gov/pub/irs-pdf/i1099da--2026.pdf",
+      "posted_date": "01/12/2026",
+      "product_number": "Instruction Form 1099-DA",
+      "revision_date": "2026",
+      "revision_year": "2026",
+      "source_page_url": "https://www.irs.gov/forms-instructions-and-publications?items_per_page=200&page=15",
+      "title": "Instructions for Form 1099-DA, Digital Asset Proceeds From Broker Transactions"
     },
     {
       "dataset": "current",
